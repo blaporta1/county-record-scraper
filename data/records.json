@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-25T14:32:14.612808Z",
+  "fetched_at": "2026-12-26T13:58:47.196224Z",
   "source": "Harris County Clerk \u2013 Official Public Records",
   "clerk_url": "https://www.cclerk.hctx.net/PublicRecords.aspx",
   "date_range": {
-    "from": "2026-12-18",
-    "to": "2026-12-25"
+    "from": "2026-12-19",
+    "to": "2026-12-26"
   },
   "total": 0,
   "with_address": 0,
